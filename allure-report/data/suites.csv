@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","60056","Cancel input and verify TextView reset","","Mon Nov 25 14:24:22 KST 2024","passed","Mon Nov 25 14:25:22 KST 2024","","","",""
+"","45582","Keypad sequence and value checks","","Mon Nov 25 14:23:36 KST 2024","passed","Mon Nov 25 14:24:22 KST 2024","","","",""
+"","20455","Verify app launch and TextView display","","Mon Nov 25 14:23:16 KST 2024","passed","Mon Nov 25 14:23:36 KST 2024","","","",""
+"","49608","Verify VAT is 9 after completing a cash payment","","Mon Nov 25 14:34:12 KST 2024","passed","Mon Nov 25 14:35:02 KST 2024","","","",""
+"","1","VAT가 9인지 확인하고 결제 완료","","Mon Nov 25 14:26:49 KST 2024","broken","Mon Nov 25 14:26:49 KST 2024","","","",""

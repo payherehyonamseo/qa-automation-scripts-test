@@ -1,0 +1,1 @@
+[{"uid":"cb69b5596dcfb45b","name":"Click product management and view WebView","time":{"start":1729735619621,"stop":1729735644968,"duration":25347},"status":"passed","severity":"normal"},{"uid":"4efccede2d4238f2","name":"Button click test","time":{"start":1729735607586,"stop":1729735619620,"duration":12034},"status":"broken","severity":"normal"}]

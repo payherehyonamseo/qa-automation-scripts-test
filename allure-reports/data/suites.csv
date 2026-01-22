@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","25347","Click product management and view WebView","","Thu Oct 24 11:06:59 KST 2024","passed","Thu Oct 24 11:07:24 KST 2024","","","",""
+"","12034","Button click test","","Thu Oct 24 11:06:47 KST 2024","broken","Thu Oct 24 11:06:59 KST 2024","","","",""
